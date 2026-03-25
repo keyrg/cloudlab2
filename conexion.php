@@ -8,7 +8,7 @@
     $user = "user=test_ysys_user";
     $password = "password=YDRxmSeU6LW6ZDaRCeUScWwvXvwRVnXZ";
 
-    $db = pg_connect("$host $port $dbname $user $password");
+    $db = pg_connect("$host $port $dbname $user $password sslmode=require");
 
     return $db;
 }
